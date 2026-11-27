@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Aria</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <h1>Aria</h1>
+  <div id="chat-window"></div>
+  <div id="boxes">
+    <button id="reset-btn" title="New chat">↺</button>
+    <input type="text" id="prompt_box" placeholder="Message Aria...">
+    <button id="button">Send</button>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
